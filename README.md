@@ -1,3 +1,5 @@
+# promptopia
+ai prompts utopia
 Promptopia
 
 Promptopia is a modern web application built with Next.js 15, MongoDB, and NextAuth.js that allows users to create, edit, delete, and view prompts. The app includes user authentication and a profile page to manage prompts.
